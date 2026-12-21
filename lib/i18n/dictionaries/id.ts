@@ -36,7 +36,7 @@ const id = {
   hero: {
     since: "Home",
     status: "Tech & Marketing Studio",
-    title: "Halo, kami Flaat Studio,\npartner Digital Sesuai Kebutuhan Bisnis Anda.",
+    title: "Kami Flaat\u00A0Studio, partner digital sesuai kebutuhan bisnis anda",
     description:
       "Mulai dari web, digital marketing, hingga integrasi AI. Kami membantu meningkatkan online presence, marketplace, dan otomasi bisnis agar berjalan lebih efisien.",
     cta: "Konsultasi Gratis",

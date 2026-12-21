@@ -28,7 +28,7 @@ const en: IDict = {
   hero: {
     since: "Home",
     status: "Tech & Marketing Studio",
-    title: "Hello, we are Flaat Studio,\na digital partner tailored to your business needs.",
+    title: "We are Flaat\u00A0Studio, a digital partner tailored to your business needs",
     description:
       "From web and digital marketing to AI integration. We help improve your online presence, marketplace performance, and business automation so everything runs more efficiently.",
     cta: "Free Consultation",

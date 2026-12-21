@@ -22,7 +22,7 @@ export default function HeroSection() {
         </div>
       </div>
 
-      <h1 className='max-w-[650px] m-0 text-accent text-2xl tab:text-3xl desk:text-4xl leading-tight tracking-tight font-medium whitespace-pre-line'>
+      <h1 className='max-w-[650px] m-0 text-accent text-2xl tab:text-3xl desk:text-4xl leading-tight tracking-tight font-medium text-balance'>
         {content.title}
       </h1>
 
