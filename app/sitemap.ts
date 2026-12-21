@@ -2,6 +2,14 @@ import type { MetadataRoute } from "next";
 
 import { siteOrigin } from "@/lib/site";
 import { sanityFetch } from "@/sanity/lib/fetch";
+import { sitemapPostsQuery } from "@/sanity/lib/queries";
+
+type PostSitemapEntry = {
+  slugId: string;
+  slugEn: string | null;
+  hasEn: boolean;
+  _updatedAt?: string;
+};
 
 type ProjectSitemapEntry = {
   _id: string;
@@ -24,6 +32,7 @@ const sitemapProjectsQuery = `
 const staticPaths = [
   "/",
   "/projects/",
+  "/blog/",
   "/contact/",
   "/tentang/",
   "/jasa-website-yogyakarta/",
@@ -33,6 +42,7 @@ const staticPaths = [
   "/jasa-digital-marketing/",
   "/en/",
   "/en/projects/",
+  "/en/blog/",
   "/en/contact/",
   "/en/about/",
   "/en/hospitality-website/",
@@ -77,5 +87,29 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return entries;
   });
 
-  return [...staticEntries, ...projectEntries];
+  const posts =
+    (await sanityFetch<PostSitemapEntry[]>({
+      query: sitemapPostsQuery,
+      revalidate: 3600,
+    })) ?? [];
+
+  const postEntries: MetadataRoute.Sitemap = posts.flatMap((post) => {
+    const lastModified = post._updatedAt ? new Date(post._updatedAt) : undefined;
+    const entries: MetadataRoute.Sitemap = [
+      { url: `${siteOrigin}/blog/${post.slugId}/`, lastModified, changeFrequency: "monthly", priority: 0.6 },
+    ];
+
+    if (post.hasEn && post.slugEn) {
+      entries.push({
+        url: `${siteOrigin}/en/blog/${post.slugEn}/`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.6,
+      });
+    }
+
+    return entries;
+  });
+
+  return [...staticEntries, ...projectEntries, ...postEntries];
 }

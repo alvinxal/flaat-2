@@ -21,6 +21,7 @@ const id = {
     about: "Tentang Kami",
     services: "Layanan",
     projects: "Portofolio",
+    blog: "Blog",
     contact: "Kontak",
   },
 
@@ -187,6 +188,30 @@ const id = {
     relatedProjects: "Project Lainnya",
     viewAll: "Lihat Semua Project",
     visitWebsite: "Kunjungi Website",
+  },
+
+  blog: {
+    title: "Blog Flaat Studio",
+    description:
+      "Artikel tentang website, sistem AI, dan digital marketing dari Flaat Studio untuk membantu bisnis Anda bertumbuh.",
+    label: "Blog",
+    heading: "Catatan tentang website, sistem AI, dan marketing untuk bisnis Anda.",
+    featured: "Artikel Unggulan",
+    archive: "Semua Artikel",
+    latest: "Terbaru",
+    all: "Semua",
+    noPosts: "Belum ada artikel.",
+    noPostsInCategory: "Belum ada artikel di kategori ini.",
+    related: "Artikel Lainnya",
+    back: "Kembali ke Blog",
+    cta: "Konsultasi Gratis",
+    ctaTitle: "Mau website atau sistem yang bekerja untuk bisnis Anda?",
+    notFoundTitle: "Artikel Tidak Ditemukan",
+    notFoundDescription: "Artikel yang Anda cari tidak ditemukan.",
+    collectionName: "Blog Flaat Studio",
+    collectionDescription:
+      "Kumpulan artikel Flaat Studio tentang web development, AI automation, dan digital marketing.",
+    by: "Oleh",
   },
 
 };

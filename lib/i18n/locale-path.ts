@@ -5,7 +5,7 @@ const ID_ONLY_PREFIXES = ["/jasa-website-yogyakarta"];
 
 // Routes where the same content lives at a different slug per locale,
 // so the path can't just be prefixed/stripped when switching languages.
-const LOCALIZED_SLUG_PREFIXES = ["/projects/"];
+const LOCALIZED_SLUG_PREFIXES = ["/projects/", "/blog/"];
 
 // Routes whose ID/EN versions live at entirely different slugs
 // (e.g. Indonesian phrasing doesn't belong in an English URL).
@@ -34,11 +34,11 @@ export function getLocaleSwitchHref(pathname: string, targetLocale: Locale): str
     return CROSS_LOCALE_EN_TO_ID[basePath];
   }
 
-  const isLocalizedSlugDetail = LOCALIZED_SLUG_PREFIXES.some(
+  const localizedSlugPrefix = LOCALIZED_SLUG_PREFIXES.find(
     (prefix) => basePath.startsWith(prefix) && basePath !== prefix,
   );
-  if (isLocalizedSlugDetail) {
-    return targetLocale === "en" ? "/en/projects/" : "/projects/";
+  if (localizedSlugPrefix) {
+    return targetLocale === "en" ? `/en${localizedSlugPrefix}` : localizedSlugPrefix;
   }
 
   const isIdOnly = ID_ONLY_PREFIXES.some((prefix) => basePath.startsWith(prefix));

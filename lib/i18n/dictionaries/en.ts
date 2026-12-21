@@ -13,6 +13,7 @@ const en: IDict = {
     about: "About Us",
     services: "Services",
     projects: "Portfolio",
+    blog: "Blog",
     contact: "Contact",
   },
 
@@ -179,6 +180,31 @@ const en: IDict = {
     viewAll: "View All Projects",
     visitWebsite: "Visit Website",
   },
+
+  blog: {
+    title: "Flaat Studio Blog",
+    description:
+      "Articles on websites, AI systems, and digital marketing from Flaat Studio to help your business grow.",
+    label: "Blog",
+    heading: "Notes on websites, AI systems, and marketing for your business.",
+    featured: "Featured Article",
+    archive: "All Articles",
+    latest: "Latest",
+    all: "All",
+    noPosts: "No articles yet.",
+    noPostsInCategory: "No articles in this category yet.",
+    related: "More Articles",
+    back: "Back to Blog",
+    cta: "Free Consultation",
+    ctaTitle: "Want a website or system that works for your business?",
+    notFoundTitle: "Article Not Found",
+    notFoundDescription: "The article you're looking for was not found.",
+    collectionName: "Flaat Studio Blog",
+    collectionDescription:
+      "A collection of Flaat Studio articles on web development, AI automation, and digital marketing.",
+    by: "By",
+  },
+
 };
 
 export default en;
