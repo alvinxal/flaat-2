@@ -28,8 +28,9 @@ const en: IDict = {
   hero: {
     since: "Home",
     status: "Tech & Marketing Studio",
-    title:
-      "A digital partner that builds websites, AI systems, and marketing strategies to accelerate your business growth.",
+    title: "Hello, we are Flaat Studio,\na digital partner tailored to your business needs.",
+    description:
+      "From web and digital marketing to AI integration. We help improve your online presence, marketplace performance, and business automation so everything runs more efficiently.",
     cta: "Free Consultation",
     ctaHref:
       "https://wa.me/6285156652910?text=Hi%20Flaat%2C%20I%27d%20like%20to%20consult%20about%20a%20website",

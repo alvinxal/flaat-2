@@ -36,8 +36,9 @@ const id = {
   hero: {
     since: "Home",
     status: "Tech & Marketing Studio",
-    title:
-      "Partner digital yang membangun website, sistem AI, dan strategi marketing untuk mempercepat pertumbuhan bisnis Anda.",
+    title: "Halo, kami Flaat Studio,\npartner Digital Sesuai Kebutuhan Bisnis Anda.",
+    description:
+      "Mulai dari web, digital marketing, hingga integrasi AI. Kami membantu meningkatkan online presence, marketplace, dan otomasi bisnis agar berjalan lebih efisien.",
     cta: "Konsultasi Gratis",
     ctaHref:
       "https://wa.me/6285156652910?text=Halo%20Flaat%2C%20saya%20ingin%20konsultasi",

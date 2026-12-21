@@ -12,7 +12,7 @@ export default function HeroSection() {
   const content = dict.hero;
 
   return (
-    <div className='relative flex flex-col justify-end gap-6 tab:gap-7 desk:gap-8 w-full h-[24rem] tab:h-[26rem] desk:h-[28rem] pt-20 pb-6'>
+    <div className='relative flex flex-col justify-end gap-6 tab:gap-7 desk:gap-8 w-full min-h-[24rem] tab:min-h-[26rem] desk:min-h-[28rem] pt-20 pb-6'>
       <div className='absolute top-0 left-0 right-0 flex items-start desk:items-center justify-between gap-6 py-3 font-mono text-xs tracking-widest uppercase'>
         <div>{content.since}</div>
         <div className='ml-auto text-right text-gray-500'>
@@ -22,9 +22,13 @@ export default function HeroSection() {
         </div>
       </div>
 
-      <h1 className='max-w-[650px] m-0 text-accent text-2xl tab:text-3xl desk:text-4xl leading-tight tracking-tight font-medium text-wrap-balance'>
+      <h1 className='max-w-[650px] m-0 text-accent text-2xl tab:text-3xl desk:text-4xl leading-tight tracking-tight font-medium whitespace-pre-line'>
         {content.title}
       </h1>
+
+      <p className='max-w-[560px] m-0 text-lg leading-[1.3] tracking-[-0.02em] font-body text-gray-500'>
+        {content.description}
+      </p>
 
       <Link
         href={content.ctaHref}
